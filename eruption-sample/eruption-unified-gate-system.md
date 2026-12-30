@@ -62,4 +62,4 @@ Think² + SATOR + number gates (method, hand, undated notebooks) → 2010 hang (
 - The gate system's pre-2010 origin is the author's account; the notebooks are undated.
 
 ---
-MIT · © 2010–2026 Jeffrey Bernard Schnaus — Schnaus House / SHNaZ Lab
+© 2010–2026 Jeffrey Bernard Schnaus — Schnaus House / SHNaZ Lab. All rights reserved. See [LICENSE](../LICENSE).

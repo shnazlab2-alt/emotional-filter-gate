@@ -12,7 +12,7 @@
     "safety",
     "typescript"
   ],
-  "license": "MIT",
+  "license": "UNLICENSED",
   "author": "Jeffrey Schnaus",
   "type": "module",
   "sideEffects": false,
