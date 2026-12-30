@@ -2,7 +2,7 @@
 
 Author: Jeffrey Schnaus
 
-Original creation dates (America/Denver, file timestamps): source files 2026-10-11 04:31–04:36 MDT; Eruption page sample (`eruption-sample/`) 2026-10-12 20:07 – 2026-10-13 15:00 MDT. License: MIT.
+Original creation dates (America/Denver, file timestamps): source files 2026-10-11 04:31–04:36 MDT; Eruption page sample (`eruption-sample/`) 2026-10-12 20:07 – 2026-10-13 15:00 MDT. License: [LICENSE](LICENSE) (all rights reserved).
 
 
 A configurable emotional filter gate for content pipelines. It parses text, runs one or more sentiment analyzers, classifies the valence state, evaluates thresholds, resolves ambiguous cases (mixed, sarcastic, uncertain, unsupported), applies overrides, and routes the result downstream.
@@ -119,7 +119,7 @@ npm run lint:package
 
 ## License
 
-MIT
+See [LICENSE](LICENSE) (all rights reserved).
 
 <!-- stamp -->
 ---
